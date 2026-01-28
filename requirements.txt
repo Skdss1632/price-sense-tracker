@@ -1,0 +1,20 @@
+# Core Dependencies
+sqlalchemy>=2.0.0
+pymysql>=1.1.0
+cryptography>=41.0.0
+python-dotenv>=1.0.0
+
+# Web Scraping
+selenium>=4.0.0
+undetected-chromedriver
+fake-useragent
+
+# Scheduling & Notifications
+schedule>=1.2.0
+requests
+
+# Development Dependencies (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.0.0
